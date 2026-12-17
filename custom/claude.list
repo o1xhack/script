@@ -1,0 +1,10 @@
+# 自写补充：MetaCubeX anthropic 没收录的 Claude 依赖。
+# 核心域名也写一份保底，防止上游误删；生成时会自动去重。
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,anthropic.com.cdn.cloudflare.net
+DOMAIN,anthropic.auth0.com
+DOMAIN,anthropic-com.ghost.io
+DOMAIN,cdn.usefathom.com

@@ -1,0 +1,9 @@
+#!name=信息面板-流媒体解锁检测
+#!desc=检测当前节点能否解锁 Netflix、Disney+、YouTube Premium。脚本来自 Rabbit-Spec/Surge（持续维护）。TG 频道 @o1xinsight
+#!category=o1xhack
+
+[Panel]
+stream-check = script-name=stream-check, title="流媒体解锁检测", content="请刷新", update-interval=3600
+
+[Script]
+stream-check = type=generic, timeout=15, script-path=https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Stream-All/Moore/Stream-All.js

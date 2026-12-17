@@ -1,0 +1,51 @@
+name: 每周检查上游更新
+
+on:
+  schedule:
+    - cron: "0 1 * * 1" # 每周一 01:00 UTC（太平洋时间周日傍晚）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 重新生成规则
+        run: python3 scripts/build.py
+
+      - name: 汇总变化
+        id: summary
+        run: |
+          {
+            echo "body<<EOF"
+            echo "上游有更新。合并后 Surge 下次更新规则时就会用上；不合并就保持现状。"
+            echo
+            for f in $(git diff --name-only -- rule upstream); do
+              added=$(git diff -U0 -- "$f" | grep -E '^\+[^+#]' | sed 's/^+//')
+              removed=$(git diff -U0 -- "$f" | grep -E '^-[^-#]' | sed 's/^-//')
+              [ -z "$added$removed" ] && continue
+              echo "### $f"
+              [ -n "$added" ] && echo "新增：" && echo "$added" | sed 's/^/- `/; s/$/`/'
+              [ -n "$removed" ] && echo "删除：" && echo "$removed" | sed 's/^/- `/; s/$/`/'
+              echo
+            done
+            echo "upstream/sukka 只用来提醒：Sukka 的 AI 清单有新域名时，看看要不要补进 custom/。"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: upstream-update
+          commit-message: 同步上游规则更新
+          title: 上游规则更新
+          body: ${{ steps.summary.outputs.body }}
+          delete-branch: true

@@ -1,66 +1,50 @@
-DOMAIN-SUFFIX,awardwallet.com // Added for webpage: awardwallet.com:443
+# 个人常用的境外站点，走 Proxy（跟随总开关）。
+# 在 Surge 里放在 AI、流媒体清单之前引用：RULE-SET,<地址>,Proxy
 
-DOMAIN-SUFFIX,blahfaw.com // Added for webpage: uschat.blahfaw.com:443
-DOMAIN-SUFFIX,blockstack.org
+# moomoo / 富途（2026-12-16 抓包：app 用到 moomoo.com、futunn.com、fututrade.com）
+DOMAIN-SUFFIX,moomoo.com
+DOMAIN-SUFFIX,moomoobull.com
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,fututrade.com
+DOMAIN-SUFFIX,futufin.com
+DOMAIN-SUFFIX,futuhn.com
 
-// Clubhouse app
-DOMAIN-SUFFIX,clubhouseapi.com
-DOMAIN-SUFFIX,clubhouseprod.s3.amazonaws.com
-DOMAIN-SUFFIX,clubhouse.pubnub.com
-DOMAIN-SUFFIX,maintenance.joinclubhouse.com
-DOMAIN-SUFFIX,ap3.agora.io
+# 加密货币
+DOMAIN-SUFFIX,coinbase.com
 
-DOMAIN-SUFFIX,duyaoss.com
-DOMAIN-SUFFIX,dlercloud.com // Dler Cloud vpn
-
-DOMAIN-SUFFIX,exist.io
-DOMAIN-SUFFIX,etherscan.io
-
-DOMAIN-SUFFIX,fireside.fm // Added for webpage: fireside.fm:443 podcast.
-DOMAIN-SUFFIX,foursquare.com // Added for webpage: api.foursquare.com:443
-DOMAIN-SUFFIX,focusedwork.app // Added for webpage: focusedwork.app:443
-
-DOMAIN-SUFFIX,gonglue.us
-
-DOMAIN-KEYWORD,huobi.com
-
-DOMAIN-SUFFIX,mtcgame.com
-DOMAIN,marriottintl.my.salesforce.com // Added for webpage: marriottintl.my.salesforce.com:443
-DOMAIN-SUFFIX,metamask.io
-
-DOMAIN,network.bazaarvoice.com // Added for webpage:network.bazaarvoice.com:443
-
-DOMAIN-SUFFIX, okex.com
-
-DOMAIN-SUFFIX,pocketcasts.com // Added for webpage: static.pocketcasts.com:443
-DOMAIN-SUFFIX,ph-files.imgix.net
-
-DOMAIN-KEYWORD,rescuetime
-DOMAIN-SUFFIX,reddit.com
-USER-AGENT,Robinhood
-DOMAIN-SUFFIX,realm.io // ream db
-DOMAIN-SUFFIX,rixcloud.com // rixcloud vpn
-DOMAIN-SUFFIX,rarbg.to // Added for webpage: rarbg.to:443
-
-USER-AGENT,Spark
-DOMAIN-SUFFIX,substack.com
-
-DOMAIN-KEYWORD,toggl
-DOMAIN-SUFFIX,t.me
-DOMAIN-KEYWORD,trakt
-DOMAIN-KEYWORD,tvdb
-DOMAIN-SUFFIX,todoist.help
-DOMAIN-SUFFIX,tradesmax.com
-DOMAIN-SUFFIX,tmdb.org
+# 影视与追剧
 DOMAIN-SUFFIX,themoviedb.org
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN-SUFFIX,thetvdb.com
+DOMAIN-SUFFIX,trakt.tv
+DOMAIN-SUFFIX,hdhive.com
+DOMAIN-SUFFIX,pocketcasts.com
 
-DOMAIN-KEYWORD,uscreditcardguide
+# 效率与健康
+DOMAIN-SUFFIX,rescuetime.com
+DOMAIN-SUFFIX,toggl.com
+DOMAIN-SUFFIX,exist.io
+DOMAIN-SUFFIX,gyrosco.pe
+DOMAIN-SUFFIX,withings.com
+DOMAIN-SUFFIX,guavahealth.com
+DOMAIN-SUFFIX,focusedwork.app
+DOMAIN-SUFFIX,immersivetranslate.com
+DOMAIN-SUFFIX,devv.ai
+
+# 开发
+DOMAIN-SUFFIX,expo.dev
+DOMAIN-SUFFIX,us-east-1.amazonaws.com
+
+# 论坛、资讯、学习
+DOMAIN-SUFFIX,uscardforum.com
+DOMAIN-SUFFIX,uscreditcardguide.com
+DOMAIN-SUFFIX,awardwallet.com
+DOMAIN-SUFFIX,dealmoon.com
+DOMAIN-SUFFIX,truthsocial.com
+DOMAIN-SUFFIX,foursquare.com
 DOMAIN-SUFFIX,udemy.com
 
-DOMAIN-SUFFIX,verylvke.com
-
-DOMAIN-KEYWORD,withings
-
-// ziahuapan
-DOMAIN-SUFFIX,yppan.com
-DOMAIN-SUFFIX,zaihuapan.com
+# 美国生活服务
+DOMAIN-SUFFIX,sjwaterhub.com
+DOMAIN-SUFFIX,mercuryinsurance.com
+DOMAIN-KEYWORD,fedex

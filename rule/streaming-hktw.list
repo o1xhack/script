@@ -1,0 +1,19 @@
+# 港台流媒体：巴哈姆特、哔哩哔哩国际版
+# 来源：MetaCubeX bahamut, MetaCubeX biliintl
+# 共 16 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
+DOMAIN-SUFFIX,api.global.bilibili.com
+DOMAIN-SUFFIX,apm-misaka.biliapi.net
+DOMAIN-SUFFIX,app.global.bilibili.com
+DOMAIN-SUFFIX,bahamut.akamaized.net
+DOMAIN-SUFFIX,bahamut.com.tw
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,biliintl.com
+DOMAIN-SUFFIX,bstarstatic.com
+DOMAIN-SUFFIX,gamer.com.tw
+DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
+DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,upos-sz-mirroralibstar1.bilivideo.com
+DOMAIN-SUFFIX,upos-sz-mirrorcosbstar1.bilivideo.com
+DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN,gamer2-cds.cdn.hinet.net

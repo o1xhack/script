@@ -1,0 +1,10 @@
+# AI 服务共用的第三方依赖：人机验证、付款、客服。
+# 这些域名不专属某一家，归「AI 其他」组（默认美国），保证登录和付款时出口和 AI 一致。
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,js.stripe.com
+DOMAIN,api.stripe.com
+DOMAIN,m.stripe.network
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com

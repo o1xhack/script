@@ -1,8 +1,12 @@
 #!name=信息面板-网络信息
-#!desc=TG频道@o1xinsight：参考各位大佬，独立分拆，自己根据需求进行模块化组建。
-
-[Script]
-net-info-panel = type=generic,timeout=5,script-path=https://raw.githubusercontent.com/Peng-YM/QuanX/master/Tools/Panels/NetInfo/net-info-panel.js
+#!desc=显示当前网络、本地 IP 和节点 IP。脚本来自 Rabbit-Spec/Surge（持续维护）。TG 频道 @o1xinsight
+#!category=o1xhack
 
 [Panel]
-net-info-panel = script-name=net-info-panel, title="网络状态", content="请刷新", style=info
+net-info-panel = script-name=net-info-panel, title="网络状态", content="请刷新", style=info, update-interval=60
+
+[Script]
+net-info-panel = type=generic, timeout=30, script-path=https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Network-Info/Moore/Network-Info.js
+
+[Host]
+ip-api.com = 208.95.112.1

@@ -1,35 +1,31 @@
+# 只认美国 IP 的服务：银行、信用卡、券商、运营商、公用事业。
+# 在 Surge 里引用到默认美国出口的策略组：RULE-SET,<地址>,美国服务
+
+# 银行与信用卡
 DOMAIN-SUFFIX,americanexpress.com
 DOMAIN-SUFFIX,amex.co
-DOMAIN-SUFFIX,alaskaair.com
-
 DOMAIN-SUFFIX,bankofamerica.com
-
 DOMAIN-SUFFIX,chase.com
 DOMAIN-SUFFIX,citi.com
-DOMAIN-SUFFIX,creditkarma.com
 DOMAIN-SUFFIX,citizensbankonline.com
-DOMAIN-SUFFIX,carvana.io // Added for: static.fastly.carvana.io:443
-DOMAIN-SUFFIX,carvana.com // Added for: static.fastly.carvana.io:443
+DOMAIN-SUFFIX,creditkarma.com
+DOMAIN-SUFFIX,experian.com
+
+# 券商
+DOMAIN-SUFFIX,robinhood.com
+DOMAIN-SUFFIX,schwab.com
+
+# 运营商、公用事业、医保
+DOMAIN-SUFFIX,t-mobile.com
+DOMAIN-SUFFIX,tmobile.com
+DOMAIN-SUFFIX,pge.com
 DOMAIN-SUFFIX,coveredca.com
 
-DOMAIN-SUFFIX,dropbox.com
-DOMAIN-SUFFIX,dealmoon.com
-
-DOMAIN-SUFFIX,experian.com // Added for: image.e.usa.experian.com:443
-
+# 出行、酒店、购物
+DOMAIN-SUFFIX,alaskaair.com
+DOMAIN-SUFFIX,email-marriott.com
+DOMAIN,marriottintl.my.salesforce.com
 DOMAIN-SUFFIX,lyft.com
-
-DOMAIN-SUFFIX,pge.com
-
-DOMAIN-SUFFIX,robinhood.com
+DOMAIN-SUFFIX,carvana.com
 DOMAIN-SUFFIX,raise.com
-
-DOMAIN-SUFFIX,tdameritrade.com
-DOMAIN-SUFFIX,tmobile.com
-DOMAIN-SUFFIX,t-mobile.com
-DOMAIN-SUFFIX,tmobile-digital.com // Added for: rabbitmq-app.cc.tmobile-digital.com:443
-DOMAIN-SUFFIX,urbanairship.com // Added for: combine.urbanairship.com:443
-DOMAIN-SUFFIX,lpsnmedia.net // Added for: lpcdn.lpsnmedia.net:443
-
-
-
+DOMAIN-SUFFIX,rentjungle.com

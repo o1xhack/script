@@ -1,9 +1,9 @@
-#!name=信息面板-flushDNS
-#!desc=TG频道@o1xinsight：参考各位大佬，独立分拆，自己根据需求进行模块化组建。
-
-[Script]
-flushDNS = type=generic,timeout=5,script-path=https://raw.githubusercontent.com/zZPiglet/Task/master/asset/flushDNS.js,argument=title=DNS FLush&icon=arrow.clockwise&color=#3d3d5b
-
+#!name=信息面板-清除 DNS 缓存
+#!desc=点一下清除 Surge 的 DNS 缓存。脚本来自 Rabbit-Spec/Surge（持续维护）。TG 频道 @o1xinsight
+#!category=o1xhack
 
 [Panel]
-flushDNS = script-name=flushDNS, icon=arrow.clockwise, update-interval=600
+flushDNS = script-name=flushDNS, update-interval=600
+
+[Script]
+flushDNS = type=generic, timeout=10, script-path=https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Flush-DNS/Moore/Flush-DNS.js, argument=title=DNS Flush&icon=arrow.clockwise&color=#3d3d5b&server=false

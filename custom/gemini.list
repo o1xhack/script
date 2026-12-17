@@ -1,0 +1,9 @@
+# 自写补充：MetaCubeX google-gemini 没收录的 Gemini 依赖。
+# 核心域名也写一份保底，防止上游误删；生成时会自动去重。
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN-SUFFIX,notebooklm.cloud.google.com
+DOMAIN,waa-pa.clients6.google.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com

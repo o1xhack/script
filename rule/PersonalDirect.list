@@ -1,0 +1,10 @@
+# 必须直连的设备和服务（摄像头等局域网/P2P 设备）。
+# 在 Surge 里引用：RULE-SET,<地址>,DIRECT
+
+# eufy 摄像头
+DOMAIN-SUFFIX,eufy.com
+AND,((PROTOCOL,UDP),(DEST-PORT,32100))
+AND,((PROTOCOL,UDP),(DEST-PORT,32108))
+
+# Simplus 智能家居
+DOMAIN,simplushome.unknowntec.com

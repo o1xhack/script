@@ -1,9 +1,9 @@
-#!name=信息面板-ipcheck
-#!desc=TG频道@o1xinsight：参考各位大佬，独立分拆，自己根据需求进行模块化组建。
-
-[Script]
-ipcheck = type=generic,timeout=5,script-path=https://raw.githubusercontent.com/congcong0806/surge-list/master/Script/ipcheck.js
-
+#!name=信息面板-节点 IP
+#!desc=显示当前节点的出口 IP 和地区。脚本来自 Rabbit-Spec/Surge（持续维护）。TG 频道 @o1xinsight
+#!category=o1xhack
 
 [Panel]
-ipcheck = script-name=ipcheck, title="节点信息", content="请刷新", style=info, update-interval=60
+ipcheck = script-name=ipcheck, title="节点详情", content="请刷新", style=info, update-interval=60
+
+[Script]
+ipcheck = type=generic, timeout=5, script-path=https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/IP-Check/Moore/IP-Check.js

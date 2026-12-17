@@ -1,0 +1,17 @@
+# GitHub Copilot / Microsoft Copilot
+# 来源：MetaCubeX github-copilot, custom/copilot.list
+# 共 14 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-reports.github.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,copilot-workspace.githubnext.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,default.exp-tas.com
+DOMAIN,edgeservices.bing.com
+DOMAIN,origin-tracker.githubusercontent.com
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,sydney.bing.com
+DOMAIN,www.bing.com

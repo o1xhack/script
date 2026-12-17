@@ -1,0 +1,11 @@
+# AI 共用依赖：人机验证、付款、客服
+# 来源：custom/ai-deps.list
+# 共 8 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN,api.stripe.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,js.stripe.com
+DOMAIN,m.stripe.network

@@ -1,0 +1,8 @@
+# 自写补充：MetaCubeX github-copilot 只管 GitHub Copilot，这里补微软 Copilot 和 Bing 对话。
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN,www.bing.com
+DOMAIN,edgeservices.bing.com
+DOMAIN,sydney.bing.com
+DOMAIN,copilot-reports.github.com
+DOMAIN,origin-tracker.githubusercontent.com
+DOMAIN,default.exp-tas.com
