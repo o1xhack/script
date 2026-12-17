@@ -59,14 +59,14 @@ FINAL,Proxy,dns-failed
 
 ## 信息面板模块
 
-在 Surge 的「模块 → 安装新模块」里粘贴地址即可。脚本来自持续维护的 [Rabbit-Spec/Surge](https://github.com/Rabbit-Spec/Surge)。
+在 Surge 的「模块 → 安装新模块」里粘贴地址即可。脚本来自持续维护的 [Rabbit-Spec/Surge](https://github.com/Rabbit-Spec/Surge) 和 [HotKids/Rules](https://github.com/HotKids/Rules)。
 
 | 模块 | 作用 | 地址 |
 |---|---|---|
 | 网络信息 | 当前网络、本地 IP、节点 IP | `https://raw.githubusercontent.com/o1xhack/script/master/Module/panel-network.sgmodule` |
 | 节点 IP | 当前节点的出口 IP 和地区 | `https://raw.githubusercontent.com/o1xhack/script/master/Module/panel-ipcheck.sgmodule` |
 | 清除 DNS 缓存 | 点一下清除 Surge 的 DNS 缓存 | `https://raw.githubusercontent.com/o1xhack/script/master/Module/panel-flushdns.sgmodule` |
-| 流媒体解锁检测 | Netflix、Disney+、YouTube Premium | `https://raw.githubusercontent.com/o1xhack/script/master/Module/panel-stream-check.sgmodule` |
+| 流媒体与 AI 解锁检测 | Netflix、Disney+、HBO Max、YouTube Premium、Spotify、TikTok、ChatGPT、Claude、Gemini、Meta AI、Reddit | `https://raw.githubusercontent.com/o1xhack/script/master/Module/panel-stream-check.sgmodule` |
 
 ## 维护
 
