@@ -1,0 +1,23 @@
+# 自写补充：人在海外看国内视频（只给美国用的配置走回国节点）。
+# MetaCubeX 没有单独的腾讯视频、腾讯体育清单（它的 tencent 包含微信、QQ 等，不需要回国），所以手写。
+# 只写视频相关域名；微信、QQ、腾讯通用图片 CDN（gtimg.com）不放进来，在海外直连就能用，不浪费回国流量。
+# 腾讯视频：网页、App、播放鉴权（vd.l.qq.com 决定能不能播）、视频 CDN
+DOMAIN-SUFFIX,v.qq.com
+DOMAIN-SUFFIX,video.qq.com
+DOMAIN-SUFFIX,qqvideo.gtimg.com
+DOMAIN-SUFFIX,video.gtimg.com
+DOMAIN-SUFFIX,v.smtcdns.com
+DOMAIN,vd.l.qq.com
+DOMAIN,vd6.l.qq.com
+DOMAIN,v.streaming.qq.com
+DOMAIN,ios.video.mpush.qq.com
+# 腾讯体育：网页、App、直播
+DOMAIN-SUFFIX,sports.qq.com
+DOMAIN,livew.l.qq.com
+# 央视频 App、央视网（MetaCubeX cctv 已有，保底）
+DOMAIN-SUFFIX,yangshipin.cn
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cntv.cn
+# 芒果 TV（MetaCubeX hunantv 已有，保底）
+DOMAIN-SUFFIX,mgtv.com
+DOMAIN-SUFFIX,hitv.com

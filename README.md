@@ -22,6 +22,7 @@ Telegram 频道：https://t.me/o1xinsight
 | `streaming.list` | Disney+、HBO、Prime Video、Hulu、Spotify、Twitch、TikTok、DAZN | MetaCubeX 对应清单 |
 | `streaming-hktw.list` | 巴哈姆特、哔哩哔哩国际版 | MetaCubeX `bahamut`、`biliintl` |
 | `games.list` | Steam、Epic、PlayStation、Nintendo、Xbox、Blizzard、EA、Ubisoft、Riot | MetaCubeX 对应清单 |
+| `china-video.list` | 人在海外看国内视频：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视 | MetaCubeX `iqiyi`、`youku`、`hunantv`、`cctv` + `custom/china-video.list` |
 | `PersonalRule.list` | 个人常用境外站点（coinbase、trakt 等） | 手写 |
 | `PersonalUS.list` | 只认美国 IP 的银行、券商（含 moomoo）、运营商、公用事业 | 手写 |
 | `PersonalDirect.list` | 必须直连的设备（eufy 摄像头等） | 手写 |
@@ -57,6 +58,13 @@ RULE-SET,https://ruleset.skk.moe/List/ip/china_ip.conf,DIRECT
 FINAL,Proxy,dns-failed
 ```
 
+人在海外时，只让国内视频走回国节点，其余直连（不浪费回国流量）：
+
+```ini
+RULE-SET,https://raw.githubusercontent.com/o1xhack/script/master/rule/china-video.list,国内视频
+FINAL,DIRECT
+```
+
 ## 信息面板模块
 
 在 Surge 的「模块 → 安装新模块」里粘贴地址即可。脚本来自持续维护的 [Rabbit-Spec/Surge](https://github.com/Rabbit-Spec/Surge) 和 [HotKids/Rules](https://github.com/HotKids/Rules)。
@@ -70,7 +78,7 @@ FINAL,Proxy,dns-failed
 
 ## 维护
 
-- 生成的清单（`chatgpt.list` 到 `games.list`）不要手改，下次生成会被覆盖。要补域名就改 `custom/` 里对应的文件，再运行 `python3 scripts/build.py`，把 `custom/` 和 `rule/` 一起提交。
+- 生成的清单（`chatgpt.list` 到 `games.list`，以及 `china-video.list`）不要手改，下次生成会被覆盖。要补域名就改 `custom/` 里对应的文件，再运行 `python3 scripts/build.py`，把 `custom/` 和 `rule/` 一起提交。
 - `Personal*.list` 是手写的，直接改。
 - 每周一 GitHub Actions 自动运行 `scripts/build.py`，上游有变化就开一个「上游规则更新」PR，列出新增和删除的条目，看过再合并。也可以在 Actions 页面手动运行。
 - `upstream/sukka/` 是 Sukka AI 清单的快照，只用来在 PR 里提醒它新增了什么，Surge 不读它。

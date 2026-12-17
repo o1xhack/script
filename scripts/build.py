@@ -28,7 +28,11 @@ OUTPUTS = {
     "streaming-hktw": ("港台流媒体：巴哈姆特、哔哩哔哩国际版", ["bahamut", "biliintl"], None),
     "games": ("游戏平台：Steam、Epic、PlayStation、Nintendo、Xbox、Blizzard、EA、Ubisoft、Riot",
               ["steam", "epicgames", "playstation", "nintendo", "xbox", "blizzard", "ea", "ubisoft", "riot"], None),
+    "china-video": ("国内视频（人在海外走回国节点）：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视",
+                    ["iqiyi", "youku", "hunantv", "cctv"], "china-video"),
 }
+# 这些清单本身就是给国内服务用的，保留 .cn 和 @cn 域名。
+KEEP_CN = {"china-video"}
 SUKKA_WATCH = ["ai", "apple_intelligence"]
 
 DOMAIN_RE = re.compile(r"^[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?(\.[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?)*$")
@@ -50,15 +54,15 @@ def fetch(url, missing_ok=False):
         sys.exit(f"下载失败 {e.code}: {url}")
 
 
-def parse_metacubex(name):
-    cn = set(fetch(METACUBEX.format(f"{name}@cn"), missing_ok=True).split())
+def parse_metacubex(name, keep_cn=False):
+    cn = set() if keep_cn else set(fetch(METACUBEX.format(f"{name}@cn"), missing_ok=True).split())
     rules = []
     for line in fetch(METACUBEX.format(name)).splitlines():
         line = line.strip()
         if not line or line.startswith("#") or line in cn:
             continue
         kind, domain = ("DOMAIN-SUFFIX", line[2:]) if line.startswith("+.") else ("DOMAIN", line)
-        if domain.endswith(".cn") or domain in CN_EXTRA:
+        if not keep_cn and (domain.endswith(".cn") or domain in CN_EXTRA):
             continue
         if not DOMAIN_RE.match(domain):
             sys.exit(f"MetaCubeX {name} 出现无法识别的行：{line!r}")
@@ -121,7 +125,7 @@ def main():
     for out, (title, mc_names, custom) in OUTPUTS.items():
         rules, sources = [], []
         for n in mc_names:
-            rules += parse_metacubex(n)
+            rules += parse_metacubex(n, keep_cn=out in KEEP_CN)
             sources.append(f"MetaCubeX {n}")
         if custom:
             rules += parse_custom(custom)
