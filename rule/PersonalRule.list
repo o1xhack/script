@@ -1,14 +1,6 @@
 # 个人常用的境外站点，走 Proxy（跟随总开关）。
 # 在 Surge 里放在 AI、流媒体清单之前引用：RULE-SET,<地址>,Proxy
 
-# moomoo / 富途（2026-12-16 抓包：app 用到 moomoo.com、futunn.com、fututrade.com）
-DOMAIN-SUFFIX,moomoo.com
-DOMAIN-SUFFIX,moomoobull.com
-DOMAIN-SUFFIX,futunn.com
-DOMAIN-SUFFIX,fututrade.com
-DOMAIN-SUFFIX,futufin.com
-DOMAIN-SUFFIX,futuhn.com
-
 # 加密货币
 DOMAIN-SUFFIX,coinbase.com
 

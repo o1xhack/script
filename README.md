@@ -22,8 +22,8 @@ Telegram 频道：https://t.me/o1xinsight
 | `streaming.list` | Disney+、HBO、Prime Video、Hulu、Spotify、Twitch、TikTok、DAZN | MetaCubeX 对应清单 |
 | `streaming-hktw.list` | 巴哈姆特、哔哩哔哩国际版 | MetaCubeX `bahamut`、`biliintl` |
 | `games.list` | Steam、Epic、PlayStation、Nintendo、Xbox、Blizzard、EA、Ubisoft、Riot | MetaCubeX 对应清单 |
-| `PersonalRule.list` | 个人常用境外站点（moomoo、coinbase、trakt 等） | 手写 |
-| `PersonalUS.list` | 只认美国 IP 的银行、券商、运营商、公用事业 | 手写 |
+| `PersonalRule.list` | 个人常用境外站点（coinbase、trakt 等） | 手写 |
+| `PersonalUS.list` | 只认美国 IP 的银行、券商（含 moomoo）、运营商、公用事业 | 手写 |
 | `PersonalDirect.list` | 必须直连的设备（eufy 摄像头等） | 手写 |
 
 MetaCubeX 的数据来自社区维护的 [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)。生成时去掉中国区域名（MetaCubeX 的 `@cn` 清单和 `.cn` 域名），让它们交给国内规则直连。

@@ -12,6 +12,16 @@ DOMAIN-SUFFIX,creditkarma.com
 DOMAIN-SUFFIX,experian.com
 
 # 券商
+# moomoo 美国账户：域名之外 app 还会直连大量腾讯云、阿里云海外 IP，按进程名整体走美国（只在 Mac 上生效），
+# 避免同一账户的连接从不同国家出去。2026-12-16 抓包确认的域名：moomoo.com、futunn.com、fututrade.com。
+PROCESS-NAME,moomoo
+PROCESS-NAME,moomoo_OpenD
+DOMAIN-SUFFIX,moomoo.com
+DOMAIN-SUFFIX,moomoobull.com
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,fututrade.com
+DOMAIN-SUFFIX,futufin.com
+DOMAIN-SUFFIX,futuhn.com
 DOMAIN-SUFFIX,robinhood.com
 DOMAIN-SUFFIX,schwab.com
 
