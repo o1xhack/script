@@ -1,6 +1,6 @@
 # 国内银行（人在海外走回国节点）：各大行、股份行、民营银行、银联
 # 来源：MetaCubeX category-bank-cn, MetaCubeX boc, MetaCubeX icbc, MetaCubeX ccb, MetaCubeX cmb, MetaCubeX citic, custom/cn-banks.list
-# 共 193 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
+# 共 196 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
 DOMAIN-SUFFIX,8008205555.cn
 DOMAIN-SUFFIX,8008205555.com
 DOMAIN-SUFFIX,95508.com
@@ -69,6 +69,7 @@ DOMAIN-SUFFIX,cignacmbamc.com
 DOMAIN-SUFFIX,citibank.com.cn
 DOMAIN-SUFFIX,citic
 DOMAIN-SUFFIX,citic-prudential.com.cn
+DOMAIN-SUFFIX,citicbank.cn
 DOMAIN-SUFFIX,citicbank.com
 DOMAIN-SUFFIX,citiccapital.com
 DOMAIN-SUFFIX,citiciam.com
@@ -173,6 +174,8 @@ DOMAIN-SUFFIX,onebank.com.cn
 DOMAIN-SUFFIX,psbc.com
 DOMAIN-SUFFIX,shrbank.com
 DOMAIN-SUFFIX,spdb.com.cn
+DOMAIN-SUFFIX,spdbccc.cn
+DOMAIN-SUFFIX,spdbccc.com.cn
 DOMAIN-SUFFIX,suningbank.com
 DOMAIN-SUFFIX,tctpwebankcdn.net
 DOMAIN-SUFFIX,test-cignacmb.com

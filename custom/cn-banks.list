@@ -1,2 +1,8 @@
 # 自写补充：国内银行 App 和网页里，上游 v2fly category-bank-cn 等清单没收录的域名。
 # 只写银行自己的域名；微信、支付宝、腾讯和阿里的通用 CDN 不放进来。
+# 以下来自 2026-12-18 在 iPhone Duo 上实测，之前落到 FINAL 直连。
+# 中信银行 App 的网页（wap.citicbank.cn）和动卡空间（*.creditcard.citicbank.cn）；上游只有 citicbank.com
+DOMAIN-SUFFIX,citicbank.cn
+# 浦发银行信用卡中心：浦大喜奔 App
+DOMAIN-SUFFIX,spdbccc.com.cn
+DOMAIN-SUFFIX,spdbccc.cn
