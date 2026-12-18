@@ -14,6 +14,10 @@ DOMAIN,ios.video.mpush.qq.com
 # 腾讯体育：网页、App、直播
 DOMAIN-SUFFIX,sports.qq.com
 DOMAIN,livew.l.qq.com
+# 腾讯体育专用的图片和 App 资源（只写带 sports 的主机名；mat1.gtimg.com 等通用 CDN、广告 sports.ssp.qq.com 和贴片广告 lives.l.qq.com 保持直连）
+DOMAIN,sports.gtimg.com
+DOMAIN,sports3.gtimg.com
+DOMAIN,shiply-sports-1258344701.file.myqcloud.com
 # 央视频 App、央视网（MetaCubeX cctv 已有，保底）
 DOMAIN-SUFFIX,yangshipin.cn
 DOMAIN-SUFFIX,cctv.com

@@ -1,6 +1,6 @@
 # 国内视频（人在海外走回国节点）：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视
 # 来源：MetaCubeX iqiyi, MetaCubeX youku, MetaCubeX hunantv, MetaCubeX cctv, custom/china-video.list
-# 共 84 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
+# 共 87 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
 DOMAIN-SUFFIX,71.am
 DOMAIN-SUFFIX,71edge.com
 DOMAIN-SUFFIX,9xsecndns.cn
@@ -81,6 +81,9 @@ DOMAIN-SUFFIX,zggbdszt.net.cn
 DOMAIN-SUFFIX,zygbdszt.net.cn
 DOMAIN,ios.video.mpush.qq.com
 DOMAIN,livew.l.qq.com
+DOMAIN,shiply-sports-1258344701.file.myqcloud.com
+DOMAIN,sports.gtimg.com
+DOMAIN,sports3.gtimg.com
 DOMAIN,v.streaming.qq.com
 DOMAIN,vd.l.qq.com
 DOMAIN,vd6.l.qq.com
