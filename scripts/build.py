@@ -34,9 +34,13 @@ OUTPUTS = {
     # MetaCubeX 的 abc 是美国 ABC 电视台，不是农行；农行 abchina.com 已在 category-bank-cn 里。
     "cn-banks": ("国内银行（人在海外走回国节点）：各大行、股份行、民营银行、银联",
                  ["category-bank-cn", "boc", "icbc", "ccb", "cmb", "citic"], "cn-banks"),
+    # tencent-tme 是腾讯音乐娱乐集团整份：QQ 音乐、全民K歌、酷狗、酷我、喜马拉雅、懒人听书。
+    # 网易云音乐不用 MetaCubeX netease（含 163 邮箱、有道），只写 custom 里的音乐域名。
+    "cn-music": ("国内音乐（人在海外走回国节点）：QQ 音乐、全民K歌、酷狗、酷我、喜马拉雅、懒人听书、网易云音乐",
+                 ["tencent-tme"], "cn-music"),
 }
 # 这些清单本身就是给国内服务用的，保留 .cn 和 @cn 域名。
-KEEP_CN = {"china-video", "cn-banks"}
+KEEP_CN = {"china-video", "cn-banks", "cn-music"}
 SUKKA_WATCH = ["ai", "apple_intelligence"]
 
 DOMAIN_RE = re.compile(r"^[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?(\.[a-z0-9_]([a-z0-9_-]*[a-z0-9_])?)*$")

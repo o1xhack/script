@@ -24,6 +24,7 @@ Telegram 频道：https://t.me/o1xinsight
 | `games.list` | Steam、Epic、PlayStation、Nintendo、Xbox、Blizzard、EA、Ubisoft、Riot | MetaCubeX 对应清单 |
 | `china-video.list` | 人在海外看国内视频：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视 | MetaCubeX `iqiyi`、`youku`、`hunantv`、`cctv` + `custom/china-video.list` |
 | `cn-banks.list` | 人在海外用国内银行 App 和网银：各大行、股份行、民营银行、银联 | MetaCubeX `category-bank-cn`、`boc`、`icbc`、`ccb`、`cmb`、`citic` + `custom/cn-banks.list` |
+| `cn-music.list` | 人在海外听国内音乐：QQ 音乐、全民K歌、酷狗、酷我（腾讯音乐）、喜马拉雅、懒人听书、网易云音乐。网易云只含 `music.163.com`、`music.126.net`，163 邮箱、有道不在内 | MetaCubeX `tencent-tme` + `custom/cn-music.list` |
 | `PersonalRule.list` | 个人常用境外站点（coinbase、trakt 等） | 手写 |
 | `PersonalUS.list` | 只认美国 IP 的银行、券商（含 moomoo）、运营商、公用事业 | 手写 |
 | `PersonalDirect.list` | 必须直连的设备（eufy 摄像头等） | 手写 |
@@ -85,7 +86,7 @@ FINAL,DIRECT
 
 ## 维护
 
-- 生成的清单（`chatgpt.list` 到 `games.list`，以及 `china-video.list`、`cn-banks.list`）不要手改，下次生成会被覆盖。要补域名就改 `custom/` 里对应的文件，再运行 `python3 scripts/build.py`，把 `custom/` 和 `rule/` 一起提交。
+- 生成的清单（`chatgpt.list` 到 `games.list`，以及 `china-video.list`、`cn-banks.list`、`cn-music.list`）不要手改，下次生成会被覆盖。要补域名就改 `custom/` 里对应的文件，再运行 `python3 scripts/build.py`，把 `custom/` 和 `rule/` 一起提交。
 - `Personal*.list` 是手写的，直接改。
 - 每周一 GitHub Actions 自动运行 `scripts/build.py`，上游有变化就开一个「上游规则更新」PR，列出新增和删除的条目，看过再合并。也可以在 Actions 页面手动运行。
 - `upstream/sukka/` 是 Sukka AI 清单的快照，只用来在 PR 里提醒它新增了什么，Surge 不读它。

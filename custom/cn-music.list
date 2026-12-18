@@ -1,0 +1,4 @@
+# 自写补充：上游 tencent-tme 没有的国内音乐域名。
+# 网易云音乐：同 Sukka neteasemusic 清单的域名部分；不写整个 163.com / 126.net，163 邮箱和有道不回国。
+DOMAIN-SUFFIX,music.163.com
+DOMAIN-SUFFIX,music.126.net

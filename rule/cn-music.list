@@ -1,0 +1,37 @@
+# 国内音乐（人在海外走回国节点）：QQ 音乐、全民K歌、酷狗、酷我、喜马拉雅、懒人听书、网易云音乐
+# 来源：MetaCubeX tencent-tme, custom/cn-music.list
+# 共 34 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
+DOMAIN-SUFFIX,97ting.com
+DOMAIN-SUFFIX,fanxingliveshow.com
+DOMAIN-SUFFIX,kg.qq.com
+DOMAIN-SUFFIX,kgimg.com
+DOMAIN-SUFFIX,kglink.cn
+DOMAIN-SUFFIX,koowo.cn
+DOMAIN-SUFFIX,koowo.com
+DOMAIN-SUFFIX,ktv.com
+DOMAIN-SUFFIX,kugoo.com
+DOMAIN-SUFFIX,kugou.com
+DOMAIN-SUFFIX,kugou.net
+DOMAIN-SUFFIX,kugouaudio.com
+DOMAIN-SUFFIX,kugouipv6.com
+DOMAIN-SUFFIX,kugoukid.com
+DOMAIN-SUFFIX,kugouliveshow.com
+DOMAIN-SUFFIX,kugouringtone.com
+DOMAIN-SUFFIX,kugousenior.com
+DOMAIN-SUFFIX,kugoustore.com
+DOMAIN-SUFFIX,kugouvoice.com
+DOMAIN-SUFFIX,kugouyouth.com
+DOMAIN-SUFFIX,kuwo.cn
+DOMAIN-SUFFIX,lrts.me
+DOMAIN-SUFFIX,mting.info
+DOMAIN-SUFFIX,music.126.net
+DOMAIN-SUFFIX,music.163.com
+DOMAIN-SUFFIX,music.qq.com
+DOMAIN-SUFFIX,qqmusic.com
+DOMAIN-SUFFIX,tencentmusic.com
+DOMAIN-SUFFIX,tingmall.com
+DOMAIN-SUFFIX,ultimatemusic.cn
+DOMAIN-SUFFIX,wting.info
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,xmcdn.com
+DOMAIN-SUFFIX,y.qq.com
