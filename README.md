@@ -76,6 +76,12 @@ FINAL,DIRECT
 | 清除 DNS 缓存 | 点一下清除 Surge 的 DNS 缓存 | `https://raw.githubusercontent.com/o1xhack/script/master/Module/panel-flushdns.sgmodule` |
 | 流媒体与 AI 解锁检测 | Netflix、Disney+、HBO Max、YouTube Premium、Spotify、TikTok、ChatGPT、Claude、Gemini、Meta AI、Reddit | `https://raw.githubusercontent.com/o1xhack/script/master/Module/panel-stream-check.sgmodule` |
 
+### 去广告模块
+
+| 模块 | 作用 | 地址 |
+|---|---|---|
+| 腾讯体育去广告 | 开屏、信息流、会员推广、金币、浮窗和视频贴片广告。改自 [Hey-sayiwanna/TencentSports-Surge](https://github.com/Hey-sayiwanna/TencentSports-Surge)，脚本固定在审过的版本，上游更新要手动改提交号。需要开启 MitM 并信任证书 | `https://raw.githubusercontent.com/o1xhack/script/master/Module/tencent-sports-adblock.sgmodule` |
+
 ## 维护
 
 - 生成的清单（`chatgpt.list` 到 `games.list`，以及 `china-video.list`）不要手改，下次生成会被覆盖。要补域名就改 `custom/` 里对应的文件，再运行 `python3 scripts/build.py`，把 `custom/` 和 `rule/` 一起提交。

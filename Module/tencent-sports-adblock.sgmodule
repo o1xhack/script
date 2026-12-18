@@ -1,0 +1,18 @@
+#!name=腾讯体育去广告
+#!desc=去掉腾讯体育开屏、信息流、会员推广、金币、浮窗和视频贴片广告。改自 Hey-sayiwanna/TencentSports-Surge v1.5.0，脚本固定在审过的 6d0055e 版本；腾讯视频播放鉴权（vd、vd6、livew、fairplay.l.qq.com）不解密、不拦。需要开启 MitM 并信任证书。TG 频道 @o1xinsight
+#!category=o1xhack
+#!arguments=底部会员:0,推荐服务:0
+#!arguments-desc=底部会员：0=去掉底部会员栏，1=保留会员栏。推荐服务（个人中心底部）：0=全部保留，1=去掉体育商城，2=整块去掉。改完划掉腾讯体育后台重开两次生效。
+
+[Map Local]
+# 视频贴片广告（lives.l.qq.com 等）本地回空，播放器不用等约 8 秒广告超时。播放鉴权主机不拦。
+^https?:\/\/(?!(?:fairplay|vd|vd6|livew)\.)[^\/]+\.l\.qq\.com\/ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+
+[MITM]
+hostname = %APPEND% -fairplay.l.qq.com, -vd.l.qq.com, -vd6.l.qq.com, -livew.l.qq.com, app.sports.qq.com, config.ab.qq.com, shequ.sports.qq.com, film.video.qq.com, sports.qq.com, matchweb.sports.qq.com, *.l.qq.com
+
+[Script]
+# config.ab.qq.com 只拦 User-Agent 含 QQSports 的请求，腾讯视频不受影响。
+TencentSportsABGuard = type=http-request, pattern=^https?:\/\/config\.ab\.qq\.com\/tab\/GetTab(?:RemoteConfig|Toggle)(?:\?.*)?$, script-path=https://raw.githubusercontent.com/Hey-sayiwanna/TencentSports-Surge/6d0055e2596bdb05af4bdd017189e67de27d9bb0/TencentSportsFloatBlock.js, timeout=5, engine=jsc
+TencentSportsAdBlock = type=http-response, pattern=^https?:\/\/(?:app\.sports\.qq\.com\/(?:init\/config|user\/homePageV2|feeds\/(?:home|list)|m\/matchAfter\/stats|match\/adBanner)|shequ\.sports\.qq\.com\/topic\/detail|film\.video\.qq\.com\/x\/sports-vip-channel\/)(?:\?.*)?$, requires-body=1, max-size=2097152, argument="vip_tab={{{底部会员}}}&rec_service={{{推荐服务}}}", script-path=https://raw.githubusercontent.com/Hey-sayiwanna/TencentSports-Surge/6d0055e2596bdb05af4bdd017189e67de27d9bb0/TencentSportsAdBlock.js, timeout=10
+TencentSportsFloatBlock = type=http-response, pattern=^https?:\/\/(?:app\.sports\.qq\.com\/(?:trpc\.sports_resource\.cgi\.ResourceCGI\/MatchWidgets|vaccess\/trpc\.sports_resource\.cgi\.ResourceCGI\/ColumnWidget|vaccess\/trpc\.sportsbasic\.column\.Column\/GetColumn)|sports\.qq\.com\/sapp\/h5msg\.htm|matchweb\.sports\.qq\.com\/trpc\.dorae\.coin\.Coin\/CoinLayer)(?:\?.*)?$, requires-body=1, script-path=https://raw.githubusercontent.com/Hey-sayiwanna/TencentSports-Surge/6d0055e2596bdb05af4bdd017189e67de27d9bb0/TencentSportsFloatBlock.js, timeout=10
