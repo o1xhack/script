@@ -22,6 +22,11 @@ DOMAIN,shiply-sports-1258344701.file.myqcloud.com
 DOMAIN-SUFFIX,yangshipin.cn
 DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,cntv.cn
+# 咪咕视频：网页、App、直播和点播 CDN（取自 v2fly chinamobile 的 Migu 段；不整份引用，那份还含 10086、139 邮箱、和包支付和手机通话用的 3GPP 域名）
+DOMAIN-SUFFIX,miguvideo.com
+DOMAIN-SUFFIX,migu.cn
+DOMAIN-SUFFIX,cmvideo.cn
+DOMAIN-SUFFIX,migucloud.com
 # 芒果 TV（MetaCubeX hunantv 已有，保底）
 DOMAIN-SUFFIX,mgtv.com
 DOMAIN-SUFFIX,hitv.com

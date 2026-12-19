@@ -22,7 +22,7 @@ Telegram 频道：https://t.me/o1xinsight
 | `streaming.list` | Disney+、HBO、Prime Video、Hulu、Spotify、Twitch、TikTok、DAZN | MetaCubeX 对应清单 |
 | `streaming-hktw.list` | 巴哈姆特、哔哩哔哩国际版 | MetaCubeX `bahamut`、`biliintl` |
 | `games.list` | Steam、Epic、PlayStation、Nintendo、Xbox、Blizzard、EA、Ubisoft、Riot | MetaCubeX 对应清单 |
-| `china-video.list` | 人在海外看国内视频：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视 | MetaCubeX `iqiyi`、`youku`、`hunantv`、`cctv` + `custom/china-video.list` |
+| `china-video.list` | 人在海外看国内视频：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视、咪咕视频 | MetaCubeX `iqiyi`、`youku`、`hunantv`、`cctv` + `custom/china-video.list` |
 | `cn-banks.list` | 人在海外用国内银行 App 和网银：各大行、股份行、民营银行、银联 | MetaCubeX `category-bank-cn`、`boc`、`icbc`、`ccb`、`cmb`、`citic` + `custom/cn-banks.list` |
 | `cn-music.list` | 人在海外听国内音乐：QQ 音乐、全民K歌、酷狗、酷我（腾讯音乐）、喜马拉雅、懒人听书、网易云音乐。网易云只含 `music.163.com`、`music.126.net`，163 邮箱、有道不在内 | MetaCubeX `tencent-tme` + `custom/cn-music.list` |
 | `PersonalRule.list` | 个人常用境外站点（coinbase、trakt 等） | 手写 |

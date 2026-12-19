@@ -28,7 +28,7 @@ OUTPUTS = {
     "streaming-hktw": ("港台流媒体：巴哈姆特、哔哩哔哩国际版", ["bahamut", "biliintl"], None),
     "games": ("游戏平台：Steam、Epic、PlayStation、Nintendo、Xbox、Blizzard、EA、Ubisoft、Riot",
               ["steam", "epicgames", "playstation", "nintendo", "xbox", "blizzard", "ea", "ubisoft", "riot"], None),
-    "china-video": ("国内视频（人在海外走回国节点）：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视",
+    "china-video": ("国内视频（人在海外走回国节点）：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视、咪咕视频",
                     ["iqiyi", "youku", "hunantv", "cctv"], "china-video"),
     # category-bank-cn 用 include 引用的中行、工行、建行、招行、中信在 MetaCubeX 转换后丢了，单独补上。
     # MetaCubeX 的 abc 是美国 ABC 电视台，不是农行；农行 abchina.com 已在 category-bank-cn 里。
