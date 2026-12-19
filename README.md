@@ -60,10 +60,12 @@ RULE-SET,https://ruleset.skk.moe/List/ip/china_ip.conf,DIRECT
 FINAL,Proxy,dns-failed
 ```
 
-人在海外时，只让国内视频走回国节点，其余直连（不浪费回国流量）：
+人在海外时，只让国内视频、银行、音乐走回国节点，其余直连（不浪费回国流量）：
 
 ```ini
-RULE-SET,https://raw.githubusercontent.com/o1xhack/script/master/rule/china-video.list,国内视频
+RULE-SET,https://raw.githubusercontent.com/o1xhack/script/master/rule/china-video.list,视频
+RULE-SET,https://raw.githubusercontent.com/o1xhack/script/master/rule/cn-banks.list,银行
+RULE-SET,https://raw.githubusercontent.com/o1xhack/script/master/rule/cn-music.list,音乐
 FINAL,DIRECT
 ```
 
