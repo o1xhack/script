@@ -1,0 +1,19 @@
+# 字节下载：人在美国时，从国区 App Store 下载或更新字节系 App（抖音、豆包、汽水音乐、番茄小说、剪映、飞书等）。
+# 苹果在点下载那一刻按 IP 拦美国用户，会提示「App 不可用」。2026-12-20 在 iPhone 上逐条排查：
+# 推送、configuration.apple.com、定位服务（ls.apple.com）这三样必须同时走非美国 IP，少一样都不行。
+# 引用到默认 DIRECT、可切到非美国节点的策略组，只在下载时切过去，下完切回 DIRECT。
+# 推送是所有 App 通知共用的长连接，一直走代理的话通知要绕路，节点一断就收不到通知。
+# 安装包本身（iosapps.itunes.apple.com）不必走代理，建议在这条规则之前单独写一条直连。手写，直接改。
+
+# App Store 商店、购买和更新请求
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+
+# 苹果推送（APNs）
+DOMAIN-SUFFIX,push.apple.com
+
+# 系统配置
+DOMAIN,configuration.apple.com
+
+# 定位服务，含按 IP 判断国家的 gspe1-ssl、gsp-ssl
+DOMAIN-SUFFIX,ls.apple.com

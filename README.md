@@ -25,6 +25,7 @@ Telegram 频道：https://t.me/o1xinsight
 | `china-video.list` | 人在海外看国内视频：爱奇艺、腾讯视频、腾讯体育、优酷、芒果 TV、央视、咪咕视频 | MetaCubeX `iqiyi`、`youku`、`hunantv`、`cctv` + `custom/china-video.list` |
 | `cn-banks.list` | 人在海外用国内银行 App 和网银：各大行、股份行、民营银行、银联 | MetaCubeX `category-bank-cn`、`boc`、`icbc`、`ccb`、`cmb`、`citic` + `custom/cn-banks.list` |
 | `cn-music.list` | 人在海外听国内音乐：QQ 音乐、全民K歌、酷狗、酷我（腾讯音乐）、喜马拉雅、懒人听书、网易云音乐。网易云只含 `music.163.com`、`music.126.net`，163 邮箱、有道不在内 | MetaCubeX `tencent-tme` + `custom/cn-music.list` |
+| `bytedance-download.list` | 人在美国从国区 App Store 下载、更新字节系 App（抖音、豆包、汽水音乐、番茄小说、剪映、飞书等）：App Store 商店请求、苹果推送、`configuration.apple.com`、定位服务。**建议只在下载时打开**，用法见下方 | 手写，2026-12-20 实测排查 |
 | `PersonalRule.list` | 个人常用境外站点（coinbase、trakt 等） | 手写 |
 | `PersonalUS.list` | 只认美国 IP 的银行、券商（含 moomoo）、运营商、公用事业 | 手写 |
 | `PersonalDirect.list` | 必须直连的设备（eufy 摄像头等） | 手写 |
@@ -69,6 +70,23 @@ RULE-SET,https://raw.githubusercontent.com/o1xhack/script/master/rule/cn-music.l
 FINAL,DIRECT
 ```
 
+### 在美国下载字节系 App
+
+人在美国时，从国区 App Store 下载或更新字节系 App 会提示「App 不可用」：苹果在点下载那一刻按 IP 拦美国用户，跟用哪个区的账号无关。逐条排查的结果是，App Store 商店请求、苹果推送、`configuration.apple.com`、定位服务（`ls.apple.com`）必须同时走非美国 IP，少一样都不行。
+
+**建议只在下载时打开。** 推送是所有 App 通知共用的长连接，一直走代理的话通知要绕路，节点一断就收不到通知；定位一直走代理，Apple 智能、地图可能会把你当成在中国。所以单独建一个默认 DIRECT 的策略组：
+
+```ini
+[Proxy Group]
+字节下载 = select, DIRECT, 回国
+
+[Rule]
+DOMAIN,iosapps.itunes.apple.com,DIRECT
+RULE-SET,https://raw.githubusercontent.com/o1xhack/script/master/rule/bytedance-download.list,字节下载
+```
+
+要下载时把「字节下载」切到回国节点，再到 App Store 点下载；下完切回 DIRECT。安装包（`iosapps.itunes.apple.com`）不用走代理，第一条规则让它直连，省流量。
+
 ## 信息面板模块
 
 在 Surge 的「模块 → 安装新模块」里粘贴地址即可。脚本来自持续维护的 [Rabbit-Spec/Surge](https://github.com/Rabbit-Spec/Surge) 和 [HotKids/Rules](https://github.com/HotKids/Rules)。
@@ -89,7 +107,7 @@ FINAL,DIRECT
 ## 维护
 
 - 生成的清单（`chatgpt.list` 到 `games.list`，以及 `china-video.list`、`cn-banks.list`、`cn-music.list`）不要手改，下次生成会被覆盖。要补域名就改 `custom/` 里对应的文件，再运行 `python3 scripts/build.py`，把 `custom/` 和 `rule/` 一起提交。
-- `Personal*.list` 是手写的，直接改。
+- `Personal*.list` 和 `bytedance-download.list` 是手写的，直接改。
 - 每周一 GitHub Actions 自动运行 `scripts/build.py`，上游有变化就开一个「上游规则更新」PR，列出新增和删除的条目，看过再合并。也可以在 Actions 页面手动运行。
 - `upstream/sukka/` 是 Sukka AI 清单的快照，只用来在 PR 里提醒它新增了什么，Surge 不读它。
 
