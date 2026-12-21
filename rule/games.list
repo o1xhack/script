@@ -1,6 +1,6 @@
 # 游戏平台：Steam、Epic、PlayStation、Nintendo、Xbox、Blizzard、EA、Ubisoft、Riot
 # 来源：MetaCubeX steam, MetaCubeX epicgames, MetaCubeX playstation, MetaCubeX nintendo, MetaCubeX xbox, MetaCubeX blizzard, MetaCubeX ea, MetaCubeX ubisoft, MetaCubeX riot
-# 共 499 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
+# 共 521 条。由 scripts/build.py 生成，不要手改；补充请写进 custom/。
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,3lateral.com
 DOMAIN-SUFFIX,ac-pocketcamp.com
@@ -8,10 +8,12 @@ DOMAIN-SUFFIX,amiibo.com
 DOMAIN-SUFFIX,anthemgame.com
 DOMAIN-SUFFIX,anthemthegame.com
 DOMAIN-SUFFIX,apexlegends.com
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,artstation.com
 DOMAIN-SUFFIX,artstationmedia.com
 DOMAIN-SUFFIX,awayoutgame.com
 DOMAIN-SUFFIX,ayudanintendo.com
+DOMAIN-SUFFIX,bandletale.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,battlebreakers.com
 DOMAIN-SUFFIX,battlefield.com
@@ -48,6 +50,7 @@ DOMAIN-SUFFIX,championshipseriesleague.com
 DOMAIN-SUFFIX,chillingo.com
 DOMAIN-SUFFIX,cncrivals.com
 DOMAIN-SUFFIX,commandandconquer.com
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,conquerwithcharacter.com
 DOMAIN-SUFFIX,convrgencegame.com
 DOMAIN-SUFFIX,crysis.jp
@@ -107,6 +110,7 @@ DOMAIN-SUFFIX,egdownload.fastly-edge.com
 DOMAIN-SUFFIX,elderscrolls.com
 DOMAIN-SUFFIX,electronicarts.com
 DOMAIN-SUFFIX,electronicarts.fr
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
 DOMAIN-SUFFIX,epicgamescdn.com
@@ -134,6 +138,7 @@ DOMAIN-SUFFIX,gloryofheracles.com
 DOMAIN-SUFFIX,hackyourconsole.com
 DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,heroesofthestorm.com
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,historyofdota.com
 DOMAIN-SUFFIX,historyofdota.net
 DOMAIN-SUFFIX,historyofdota.org
@@ -264,6 +269,8 @@ DOMAIN-SUFFIX,playhearthstone.com
 DOMAIN-SUFFIX,playnintendo.com
 DOMAIN-SUFFIX,playoverwatch.com
 DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,playstation
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstation.net
@@ -304,22 +311,30 @@ DOMAIN-SUFFIX,pvzheroes.com
 DOMAIN-SUFFIX,quixel.com
 DOMAIN-SUFFIX,quixel.se
 DOMAIN-SUFFIX,radgametools.com
+DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,realityscan.com
 DOMAIN-SUFFIX,renovacionxboxlive.com
+DOMAIN-SUFFIX,rgmerch.io
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,riot-games.com
+DOMAIN-SUFFIX,riot-store.co.kr
 DOMAIN-SUFFIX,riot.com
 DOMAIN-SUFFIX,riot.net
+DOMAIN-SUFFIX,riotcdn.com
 DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
 DOMAIN-SUFFIX,riotforgegames.com
 DOMAIN-SUFFIX,riotgames.co.kr
 DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotgames.info
+DOMAIN-SUFFIX,riotgames.io
 DOMAIN-SUFFIX,riotgames.jp
 DOMAIN-SUFFIX,riotgames.net
 DOMAIN-SUFFIX,riotgames.tv
 DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,roborecall.com
 DOMAIN-SUFFIX,rstatic.net
 DOMAIN-SUFFIX,ruinedking.com
@@ -330,6 +345,7 @@ DOMAIN-SUFFIX,simcity-buildit.com
 DOMAIN-SUFFIX,simcity.com
 DOMAIN-SUFFIX,skate2.com
 DOMAIN-SUFFIX,sketchfab.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,spearhead.kr
 DOMAIN-SUFFIX,speedhunters.com
@@ -375,10 +391,13 @@ DOMAIN-SUFFIX,swjedifallenorder.com
 DOMAIN-SUFFIX,swjfo.com
 DOMAIN-SUFFIX,swtor.com
 DOMAIN-SUFFIX,swtor.net
+DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,thedreadwolfrises.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,thesims.com
 DOMAIN-SUFFIX,thesims3.com
 DOMAIN-SUFFIX,thesims4.com
@@ -403,6 +422,7 @@ DOMAIN-SUFFIX,unrealtournament.com
 DOMAIN-SUFFIX,uo.com
 DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,uplay.com
+DOMAIN-SUFFIX,valorantesports.com
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,visceralgames.com
@@ -416,6 +436,7 @@ DOMAIN-SUFFIX,wiisports.com
 DOMAIN-SUFFIX,wiisportsresort.com
 DOMAIN-SUFFIX,wiiugamepad.com
 DOMAIN-SUFFIX,wiivc.net
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,worldofwarcraft.com
 DOMAIN-SUFFIX,xbox
 DOMAIN-SUFFIX,xbox.co
@@ -459,6 +480,7 @@ DOMAIN,f3b7q2p3.ssl.hwcdn.net
 DOMAIN,lolstatic-a.akamaihd.net
 DOMAIN,origin-a.akamaihd.net
 DOMAIN,prodforza.blob.core.windows.net
+DOMAIN,riotgamespatcher-a.akamaihd.net
 DOMAIN,steambroadcast.akamaized.net
 DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN,steamcloudsweden.blob.core.windows.net
